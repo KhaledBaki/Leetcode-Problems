@@ -79,6 +79,7 @@
 1302. Deepest Leaves Sum
 1305. All Elements in Two Binary Search Trees
 1323. Maximum 69 Number
+1351. Count Negative Numbers in a Sorted Matrix
 1365. How Many Numbers Are Smaller Than the Current Number
 1379. Find a Corresponding Node of a Binary Tree in a Clone of That Tree
 1464. Maximum Product of Two Elements in an Array
