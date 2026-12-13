@@ -93,6 +93,7 @@
 1768. Merge Strings Alternately
 1822. Sign of the Product of an Array
 1832. Check if the Sentence Is Pangram
+1844. Replace All Digits with Characters
 1929. Concatenation of Array
 2011. Final Value of Variable After Performing Operations
 2089. Find Target Indices After Sorting Array
