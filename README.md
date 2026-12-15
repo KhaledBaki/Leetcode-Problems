@@ -121,6 +121,7 @@
 3099. Harshad Number
 3110. Score of a String
 3232. Find if Digit Game Can Be Won
+3280. Convert Date to Binary
 3289. The Two Sneaky Numbers of Digitville
 3467. Transform Array by Parity
 3498. Reverse Degree of a String
