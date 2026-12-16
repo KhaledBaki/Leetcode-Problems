@@ -38,6 +38,7 @@
 195. Tenth Line
 202. Happy Number
 206. Reverse Linked List
+217. Contains Duplicate
 227. Basic Calculator II
 231. Power of Two
 234. Palindrome Linked List
