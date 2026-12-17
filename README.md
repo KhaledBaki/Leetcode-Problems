@@ -137,6 +137,7 @@
 3754. Concatenate Non-Zero Digits and Multiply by Sum I
 3783. Mirror Distance of an Integer
 3794. Reverse String Prefix
+3856. Trim Trailing Vowels
 3875. Construct Uniform Parity Array I
 3894. Traffic Signal Color
 3898. Find the Degree of Each Vertex
