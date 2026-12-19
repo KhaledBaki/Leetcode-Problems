@@ -97,6 +97,7 @@
 1832. Check if the Sentence Is Pangram
 1844. Replace All Digits with Characters
 1929. Concatenation of Array
+1961. Check If String Is a Prefix of Array
 2011. Final Value of Variable After Performing Operations
 2089. Find Target Indices After Sorting Array
 2114. Maximum Number of Words Found in Sentences
