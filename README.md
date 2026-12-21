@@ -154,6 +154,7 @@
 ## In Progress 🔨
 ```
 27. Remove Element
+405. Convert a Number to Hexadecimal
 617. Merge Two Binary Trees
 662. Maximum Width of Binary Tree
 1260. Shift 2D Grid
