@@ -15,6 +15,7 @@
 28. Find the Index of the First Occurrence in a String
 35. Search Insert Position
 50. Pow(x, n)
+54. Spiral Matrix
 58. Length of Last Word
 61. Rotate List
 66. Plus One
