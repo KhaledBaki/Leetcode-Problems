@@ -58,6 +58,7 @@
 389. Find the Difference
 405. Convert a Number to Hexadecimal
 434. Number of Segments in a String
+445. Add Two Numbers II
 459. Repeated Substring Pattern
 500. Keyboard Row
 504. Base 7
