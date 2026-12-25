@@ -160,6 +160,7 @@
 27. Remove Element
 617. Merge Two Binary Trees
 662. Maximum Width of Binary Tree
+832. Flipping an Image
 1260. Shift 2D Grid
 1331. Rank Transform of an Array
 1448. Count Good Nodes in Binary Tree
