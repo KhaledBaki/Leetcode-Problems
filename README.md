@@ -49,6 +49,7 @@
 263. Ugly Number
 268. Missing Number
 283. Move Zeroes
+292. Nim Game
 326. Power of Three
 338. Counting Bits
 344. Reverse String
