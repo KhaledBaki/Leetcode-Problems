@@ -72,6 +72,7 @@
 709. To Lower Case
 771. Jewels and Stones
 832. Flipping an Image
+844. Backspace String Compare
 860. Lemonade Change
 876. Middle of the Linked List
 896. Monotonic Array
