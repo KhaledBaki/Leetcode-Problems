@@ -159,6 +159,7 @@
 ## In Progress 🔨
 ```
 27. Remove Element
+257. Binary Tree Paths
 617. Merge Two Binary Trees
 662. Maximum Width of Binary Tree
 1260. Shift 2D Grid
