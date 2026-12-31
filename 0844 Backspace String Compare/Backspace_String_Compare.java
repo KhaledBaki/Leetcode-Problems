@@ -18,7 +18,7 @@ class Solution {
 
         for(int i = 0; i < t.length(); i++){
             if(t.charAt(i) == '#'){
-                if(firstString.isEmpty()){
+                if(secondString.isEmpty()){
                     continue;
                 }
                 secondString.pop();
