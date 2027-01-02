@@ -100,6 +100,7 @@
 1672. Richest Customer Wealth
 1716. Calculate Money in Leetcode Bank
 1768. Merge Strings Alternately
+1796. Second Largest Digit in a String
 1822. Sign of the Product of an Array
 1832. Check if the Sentence Is Pangram
 1844. Replace All Digits with Characters
